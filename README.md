@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Sumit Kumar Terminal" />
+# `SUMIT KUMAR`
+**Cybersecurity & Full-Stack Builder** · *Offensive Security · Cloud · Systems*
 
 <br/>
 
@@ -12,33 +13,37 @@
 
 ---
 
-## `01 // CREDENTIALS`
+### `01 // RECOGNITION & CREDENTIALS`
+> *Proof, on the record.*
 
-| DOMAIN | STATUS | FOCUS |
+| Track | Credential | Focus Areas |
 | :--- | :--- | :--- |
-| **Offensive Sec & CTF** | National / Global Solver | `Web Exploitation` · `Reverse Engineering` · `Cryptography` · `PrivEsc` · `Forensics` |
-| **AWS Cloud Sec** | AWS Cloud Badge | `IAM Hardening` · `VPC Peering` · `EC2 Isolation` · `CloudTrail` · `CloudWatch` |
+| **Offensive Sec // CTF** | **National / Global CTF Solver** | `Web Exploitation` · `Reverse Engineering` · `Cryptography` · `PrivEsc` · `Forensics` · `Network Sec` |
+| **Cloud // AWS** | **AWS Cloud Computing Badge** | `IAM Hardening` · `VPC Peering` · `EC2 Isolation` · `CloudTrail` · `CloudWatch` |
 
 ---
 
-## `02 // BUILDS`
+### `02 // PRODUCTS, NOT ASSIGNMENTS.`
 
-| # | PROJECT | WHAT IT DOES | STACK | REPO |
+| # | Project | Summary | Stack | Links |
 | :-: | :--- | :--- | :--- | :--- |
-| **01** | **Lattix-card** | Dynamic card system with cryptographic verification, tokenized auth, and fast UI. | `Full-Stack` · `Crypto` · `RBAC` | [Inspect](https://github.com/sumitkumardev-tech/Lattix-card) |
-| **02** | **Apexflow** | Zero-trust workflow pipeline with resilient API relays and live state sync. | `Node.js` · `Python` · `Docker` · `API Gateway` | [Inspect](https://github.com/sumitkumardev-tech/Apexflow) |
+| **01** | **Lattix-card** | Dynamic card infrastructure with cryptographic verification layers, tokenized auth, and responsive UI. | `Full-Stack` · `Cryptography` · `Security RBAC` · `Modern UI` | [Repo](https://github.com/sumitkumardev-tech/Lattix-card) |
+| **02** | **Apexflow** | Automated workflow pipeline engine engineered for zero-trust data throughput, resilient API relays, and real-time state sync. | `Node.js / Python` · `Distributed Arch` · `Docker` · `API Gateway` | [Repo](https://github.com/sumitkumardev-tech/Apexflow) |
 
 ---
 
-## `03 // ARSENAL`
+### `03 // TECH ARSENAL`
 
-<div align="center">
-  <img src="./assets/tools.svg" width="100%" alt="Tech Arsenal" />
-</div>
+| Layer | Tools & Stack |
+| :--- | :--- |
+| **Offensive & Sec** | `Burp Suite` · `Nmap` · `Wireshark` · `Ghidra / IDA` · `Metasploit` · `Linux PrivEsc` |
+| **Backend & Systems** | `Node.js` · `Python` · `REST / API Gateway` · `Auth / RBAC` · `Cryptography` |
+| **Cloud & DevOps** | `AWS (IAM, VPC, EC2, CloudTrail, CloudWatch)` · `Docker` · `Git & GitHub Actions` |
 
 ---
 
-## `04 // TELEMETRY`
+### `04 // COMMIT LOG & RADAR`
+> *A year of building, one square at a time.*
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sumitkumardev-tech&show_icons=true&bg_color=040b17&border_color=00e5ff&title_color=00e5ff&icon_color=00e5ff&text_color=8ab4f8&hide_border=false" width="49%" alt="GitHub Stats" />
@@ -49,7 +54,7 @@
 
 ---
 
-## `05 // SHELL`
+### `05 // SYSTEM TERMINAL`
 
 ```text
 $ nmap -sV -p 443 portfolio.sumit.dev
