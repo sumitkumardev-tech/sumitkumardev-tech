@@ -7,9 +7,15 @@
 
 <!-- ELECTRIC BLUE SOCIAL BADGES -->
 <p align="center">
-  <a href="https://github.com/sumitkumardev-tech"><img src="https://img.shields.io/badge/GitHub-sumitkumardev--tech-051329?style=for-the-badge&logo=github&logoColor=00e5ff&labelColor=051329" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-051329?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=051329" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Encrypted_Comms-Email-051329?style=for-the-badge&logo=gmail&logoColor=00e5ff&labelColor=051329" /></a>
+  <a href="https://github.com/sumitkumardev-tech">
+    <img src="https://img.shields.io/badge/GitHub-sumitkumardev--tech-051329?style=for-the-badge&logo=github&logoColor=00e5ff&labelColor=051329" alt="GitHub Profile" />
+  </a>
+  <a href="https://linkedin.com/in/REPLACE_WITH_YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-051329?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=051329" alt="LinkedIn Profile" />
+  </a>
+  <a href="mailto:REPLACE_WITH_YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Encrypted_Comms-Email-051329?style=for-the-badge&logo=gmail&logoColor=00e5ff&labelColor=051329" alt="Email Contact" />
+  </a>
 </p>
 
 </div>
@@ -47,8 +53,8 @@
       <p>Next-generation dynamic card infrastructure with cryptographic verification layers, tokenized authentication, and high responsiveness.</p>
       <p><font color="#00e5ff"><b>Tech:</b></font> <code>Full-Stack</code> • <code>Cryptography</code> • <code>Security RBAC</code> • <code>Modern UI</code></p>
       <p>
-        <a href="https://github.com/sumitkumardev-tech/Lattix-card"><b>[ Inspect Repo ]</b></a> &nbsp;&nbsp;|&nbsp;&nbsp; 
-        <a href="#"><b>[ Live Deployment ]</b></a>
+        <a href="https://github.com/sumitkumardev-tech/Lattix-card"><b>[ Inspect Repo ]</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+        <a href="#02--products-not-assignments"><b>[ Live Deployment ]</b></a>
       </p>
     </td>
     <td width="50%" bgcolor="#071833">
@@ -56,8 +62,8 @@
       <p>High-efficiency automated workflow pipeline engine engineered for zero-trust data throughput, resilient API relays, and real-time state sync.</p>
       <p><font color="#00e5ff"><b>Tech:</b></font> <code>Node.js / Python</code> • <code>Distributed Architecture</code> • <code>Docker</code> • <code>API Gateway</code></p>
       <p>
-        <a href="https://github.com/sumitkumardev-tech/Apexflow"><b>[ Inspect Repo ]</b></a> &nbsp;&nbsp;|&nbsp;&nbsp; 
-        <a href="#"><b>[ Live Deployment ]</b></a>
+        <a href="https://github.com/sumitkumardev-tech/Apexflow"><b>[ Inspect Repo ]</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+        <a href="#02--products-not-assignments"><b>[ Live Deployment ]</b></a>
       </p>
     </td>
   </tr>
@@ -77,8 +83,8 @@
 
 <div align="center">
   <!-- Electric Blue GitHub Stats -->
-  <img src="https://github-readme-stats.vercel.app/api?username=sumitkumardev-tech&show_icons=true&bg_color=040b17&border_color=00e5ff&title_color=00e5ff&icon_color=00e5ff&text_color=8ab4f8&hide_border=false" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumitkumardev-tech&layout=compact&bg_color=040b17&border_color=00e5ff&title_color=00e5ff&text_color=8ab4f8&hide_border=false" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sumitkumardev-tech&show_icons=true&bg_color=040b17&border_color=00e5ff&title_color=00e5ff&icon_color=00e5ff&text_color=8ab4f8&hide_border=false" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumitkumardev-tech&layout=compact&bg_color=040b17&border_color=00e5ff&title_color=00e5ff&text_color=8ab4f8&hide_border=false" width="49%" alt="Top Languages" />
 </div>
 
 <br/>
