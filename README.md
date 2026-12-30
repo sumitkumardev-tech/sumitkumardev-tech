@@ -1,40 +1,23 @@
-<!-- Animated Wave Header -->
+<!-- Terminal Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:040b17,50:071833,100:00e5ff&height=180&section=header&text=SUMIT%20KUMAR&fontSize=55&fontColor=00e5ff&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%26%20Full-Stack%20Developer&descAlignY=58&descColor=8ab4f8" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0a0e14&height=140&section=header&text=root@sumit:~%23%20whoami&fontSize=38&fontColor=00ff41&fontAlignY=45&desc=CYBERSECURITY%20%7C%20LINUX%20DEV%20%7C%20FULL-STACK%20BUILDER&descAlignY=72&descColor=00d9ff" width="100%" />
 </p>
 
-<!-- Animated Typing SVG -->
+<!-- Live Terminal Typing -->
 <p align="center">
-  <a href="https://sumitkumar.dpdns.org">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=B.Tech+CSE+(Cyber+Security)+@+SISTec+Bhopal+'29;Technical+Project+Developer+@+CYTREX;Building+MediCurasa+%E2%80%94+Real-time+Healthcare+Platform;CTF+Solver+%7C+AWS+Cloud+Badge+%7C+Full-Stack+Builder" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=00FF41&background=0A0E1400&center=true&vCenter=true&width=720&lines=%5B+%5D+Initializing+dossier+for+Sumit+Kumar...;%5B+%5D+B.Tech+CSE+(Cyber+Security)+@+SISTec+Bhopal+'29;%5B+%5D+Technical+Project+Developer+@+CYTREX;%5B+%5D+OS+Architect+%7C+Building+SyM+OS+(Ubuntu+24.04);%5B+%5D+Team+Manager+@+Team+Zipher+(MediCurasa);%5B+%5D+CTF+Player+%7C+AWS+Cloud+Badge+%7C+Full-Stack+Dev" alt="Typing SVG" />
 </p>
 
-<!-- Social & Contact Badges -->
+<!-- Status Badges -->
 <p align="center">
-  <a href="https://sumitkumar.dpdns.org"><img src="https://img.shields.io/badge/PORTFOLIO-sumitkumar.dpdns.org-071833?style=for-the-badge&logo=vercel&logoColor=00e5ff&labelColor=051329" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sumit-kumar-tech"><img src="https://img.shields.io/badge/LINKEDIN-sumit--kumar--tech-071833?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=051329" alt="LinkedIn" /></a>
-  <a href="mailto:sumitkumar.tech@proton.me"><img src="https://img.shields.io/badge/EMAIL-sumitkumar.tech%40proton.me-071833?style=for-the-badge&logo=protonmail&logoColor=00e5ff&labelColor=051329" alt="Email" /></a>
-  <a href="https://github.com/sumitkumardev-tech"><img src="https://img.shields.io/badge/GITHUB-sumitkumardev--tech-071833?style=for-the-badge&logo=github&logoColor=00e5ff&labelColor=051329" alt="GitHub" /></a>
-</p>
-
-<!-- Profile Views Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sumitkumardev-tech&label=Profile%20Views&color=00e5ff&style=flat-square" alt="Profile Views" />
+  <a href="https://sumitkumar.dpdns.org"><img src="https://img.shields.io/badge/PORTFOLIO-0a0e14?style=for-the-badge&logo=vercel&logoColor=00ff41&labelColor=000000" /></a>
+  <a href="https://www.linkedin.com/in/sumit-kumar-tech"><img src="https://img.shields.io/badge/LINKEDIN-0a0e14?style=for-the-badge&logo=linkedin&logoColor=00d9ff&labelColor=000000" /></a>
+  <a href="mailto:sumitkumar.tech@proton.me"><img src="https://img.shields.io/badge/PROTONMAIL-0a0e14?style=for-the-badge&logo=protonmail&logoColor=00ff41&labelColor=000000" /></a>
+  <a href="https://sumitkumardev-tech.github.io/symos-repo"><img src="https://img.shields.io/badge/SyM_OS_REPO-0a0e14?style=for-the-badge&logo=linux&logoColor=00d9ff&labelColor=000000" /></a>
 </p>
 
 ---
 
-### `01 // ABOUT ME`
-
-```yaml
-name: Sumit Kumar
-role: Cybersecurity & Full-Stack Developer
-education: B.Tech CSE (Cyber Security) — SISTec, Bhopal (2025–2029)
-community: Technical Project Developer @ CYTREX (2026–27)
-currently_building: MediCurasa (Healthcare Platform MVP)
-open_to:
-  - Full-Stack Development Internships
-  - Software Engineering (SDE) Roles
-  - Cyber Security & Software Testing
-location: Bhopal, Madhya Pradesh, India
+```bash
+┌──(sumit㉿sistec)-[~]
+└─$ cat /etc/sumit/dossier.json
